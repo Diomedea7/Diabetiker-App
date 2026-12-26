@@ -11,7 +11,7 @@ Dieses Repository enthält den vollständigen Android-Entwicklungsstand 0.2.0 un
 | Datenauswahl und Belege | `data/selection.mjs`, `gi-additions.json`, `gi-sources.json`, `gi-evidence.json`, `catalog-audit.tsv`, `source-manifest.json`, `usda-gi-audit.json` | Auswahl, Portionsvorschläge, Nachweise, Quellen, Lizenzen und Prüfsummen |
 | Tests | `app/src/test/`, `app/src/androidTest/`, `app/schemas/` | Referenz für Rechen-, Such-, Sortier-, Import- und Migrationsverhalten |
 | Werkzeuge | `tools/` | Katalogprüfung, optionale Datenaufbereitung und Erzeugung der Android-Texte |
-| Dokumentation | `README.md`, `THIRD_PARTY_NOTICES.md`, `docs/` | Installation, Datenregeln, Veröffentlichung und iOS-Übernahme |
+| Dokumentation | `README.md`, `IOS_HANDOVER.md`, `THIRD_PARTY_NOTICES.md`, `docs/` | Installation, Datenregeln, Veröffentlichung und vollständige iOS-Übergabe |
 
 ## Bewusst lokal
 

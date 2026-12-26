@@ -4,6 +4,8 @@ Native Android-App in Kotlin und Jetpack Compose, Arbeitstitel „Diabetes-App�
 
 Repository: [Diomedea7/Diabetiker-App](https://github.com/Diomedea7/Diabetiker-App). Für die spätere native iOS-Version siehe [Start auf dem Mac](docs/IOS-START.md). Der [versionierte Dateiumfang](docs/DATEIEN.md) beschreibt Quellcode, Daten und ausgeschlossene lokale Dateien; [Quellen- und Lizenzhinweise](THIRD_PARTY_NOTICES.md) gelten auch für die Übernahme nach iOS. Ein Xcode-Projekt ist noch nicht enthalten.
 
+Die [vollständige iOS-Übergabe](IOS_HANDOVER.md) beschreibt alle Bildschirme, Datenmodelle, Berechnungen, gespeicherten Zustände, Designentscheidungen, bisherigen Fehlerkorrekturen und Abnahmekriterien für Swift und SwiftUI.
+
 ## Aktueller Umfang
 
 - 300 einzeln belegte Lebensmitteleinträge in zwölf Kategorien. Rohe, trockene und zubereitete Formen sind getrennte Datensätze.

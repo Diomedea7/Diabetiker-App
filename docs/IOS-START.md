@@ -2,6 +2,8 @@
 
 Stand: Android-Version 0.2.0, 300 Lebensmittel, zwölf Kategorien, 81 GI-Richtwerte. Dieses Repository enthält noch kein Xcode-Projekt und keine fertige iOS-App. Daten, Quellen, Texte und fachliche Regeln sind für die Übernahme dokumentiert. Die Android-App bleibt in ihrer bestehenden Verzeichnisstruktur.
 
+Die ausführliche Funktions-, Daten-, Speicher-, Design- und Testreferenz steht in [IOS_HANDOVER.md](../IOS_HANDOVER.md). Diese Seite bleibt die kurze Anleitung für den Einstieg auf dem Mac.
+
 ## Repository übernehmen
 
 Im Terminal auf dem Mac:
