@@ -1,0 +1,243 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 2,
+    "identityHash": "532050ab7e7fd000b78b4e6cc688cb8a",
+    "entities": [
+      {
+        "tableName": "foods",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `nameDe` TEXT NOT NULL, `nameEn` TEXT NOT NULL, `category` TEXT NOT NULL, `preparation` TEXT NOT NULL, `defaultPortionG` REAL NOT NULL, `kcal` REAL NOT NULL, `carbsTotal` REAL NOT NULL, `carbsAvailable` REAL NOT NULL, `fiber` REAL NOT NULL, `protein` REAL NOT NULL, `fat` REAL NOT NULL, `gi` REAL, `giSourceFood` TEXT NOT NULL, `giSourceNote` TEXT NOT NULL, `giSourceUrl` TEXT NOT NULL, `fdcId` INTEGER NOT NULL, `sourceDescription` TEXT NOT NULL, `generalInfoDe` TEXT NOT NULL, `generalInfoEn` TEXT NOT NULL, `diabetesInfoDe` TEXT NOT NULL, `diabetesInfoEn` TEXT NOT NULL, `preparationInfoDe` TEXT NOT NULL, `preparationInfoEn` TEXT NOT NULL, `practicalTipsDe` TEXT NOT NULL, `practicalTipsEn` TEXT NOT NULL, `giSourceId` TEXT NOT NULL DEFAULT '', `giMatchNoteDe` TEXT NOT NULL DEFAULT '', `giMatchNoteEn` TEXT NOT NULL DEFAULT '', PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nameDe",
+            "columnName": "nameDe",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nameEn",
+            "columnName": "nameEn",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "preparation",
+            "columnName": "preparation",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "defaultPortionG",
+            "columnName": "defaultPortionG",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kcal",
+            "columnName": "kcal",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "carbsTotal",
+            "columnName": "carbsTotal",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "carbsAvailable",
+            "columnName": "carbsAvailable",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fiber",
+            "columnName": "fiber",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "protein",
+            "columnName": "protein",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fat",
+            "columnName": "fat",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "gi",
+            "columnName": "gi",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "giSourceFood",
+            "columnName": "giSourceFood",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "giSourceNote",
+            "columnName": "giSourceNote",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "giSourceUrl",
+            "columnName": "giSourceUrl",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fdcId",
+            "columnName": "fdcId",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceDescription",
+            "columnName": "sourceDescription",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "generalInfoDe",
+            "columnName": "generalInfoDe",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "generalInfoEn",
+            "columnName": "generalInfoEn",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "diabetesInfoDe",
+            "columnName": "diabetesInfoDe",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "diabetesInfoEn",
+            "columnName": "diabetesInfoEn",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "preparationInfoDe",
+            "columnName": "preparationInfoDe",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "preparationInfoEn",
+            "columnName": "preparationInfoEn",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "practicalTipsDe",
+            "columnName": "practicalTipsDe",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "practicalTipsEn",
+            "columnName": "practicalTipsEn",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "giSourceId",
+            "columnName": "giSourceId",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          },
+          {
+            "fieldPath": "giMatchNoteDe",
+            "columnName": "giMatchNoteDe",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          },
+          {
+            "fieldPath": "giMatchNoteEn",
+            "columnName": "giMatchNoteEn",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "favorites",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`foodId` TEXT NOT NULL, PRIMARY KEY(`foodId`))",
+        "fields": [
+          {
+            "fieldPath": "foodId",
+            "columnName": "foodId",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "foodId"
+          ]
+        }
+      },
+      {
+        "tableName": "catalog_metadata",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`key` TEXT NOT NULL, `value` TEXT NOT NULL, PRIMARY KEY(`key`))",
+        "fields": [
+          {
+            "fieldPath": "key",
+            "columnName": "key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "value",
+            "columnName": "value",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "key"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '532050ab7e7fd000b78b4e6cc688cb8a')"
+    ]
+  }
+}

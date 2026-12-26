@@ -1,0 +1,86 @@
+[
+  {
+    "fdcId": 169086,
+    "gi": 47.9,
+    "sourceId": "chen2011",
+    "locator": "Table 3, Lychees, healthy subjects",
+    "sourceFood": "Lychees, fresh; healthy subjects (n = 20)",
+    "sourceNote": "Table 3 reports GI 47.9 ± 6.8 (SEM) for lychees in 20 healthy subjects. Glucose was the reference, with 25 g carbohydrate portions. The separate result in 17 participants with type 2 diabetes was not substituted for the healthy-participant mean.",
+    "matchNoteDe": "Studienwert für frische Litschi aus Taiwan. Untersucht wurden 20 gesunde Personen mit 25 g Kohlenhydraten je Testportion. Sorte und Herkunft des USDA-Lebensmittels sind nicht identisch belegt.",
+    "matchNoteEn": "Study value for fresh lychees from Taiwan, tested in 20 healthy participants using 25 g carbohydrate portions. Cultivar and origin are not verified as identical to the USDA food.",
+    "reference": "glucose",
+    "match": "same-food-form"
+  },
+  {
+    "fdcId": 168910,
+    "gi": 54.3,
+    "sourceId": "camps2021",
+    "locator": "Table 4, Wholegrain Spaghetti, GI mean",
+    "sourceFood": "Wholegrain (wholewheat) spaghetti, Barilla; boiled 8 minutes",
+    "sourceNote": "Table 4 reports mean GI 54.3 ± 21.9 (SD); the median 51.4 was not used. Thirty healthy participants completed all treatments. The reference was 50 g anhydrous glucose, tested three times. Table 2 describes wholegrain spaghetti boiled for 8 minutes in salted water. This is one tested pasta product, not a universal value for every whole-wheat shape or cooking duration.",
+    "matchNoteDe": "Gemessen an Vollkornspaghetti der Marke Barilla, acht Minuten in Salzwasser gekocht; 30 gesunde Personen. Auf den allgemeinen USDA-Eintrag für gekochte Vollkornnudeln übertragen. Form, Marke und Garzeit können abweichen.",
+    "matchNoteEn": "Measured for Barilla wholegrain spaghetti boiled eight minutes in salted water, in 30 healthy participants. Applied to the generic USDA cooked whole-wheat pasta record; shape, brand and cooking time may differ.",
+    "reference": "glucose",
+    "match": "similar-food"
+  },
+  {
+    "fdcId": 168013,
+    "gi": 56,
+    "sourceId": "henry2021",
+    "locator": "Table 1, row 59 (reference 32)",
+    "sourceFood": "Multi-grains bread, Malaysia",
+    "sourceNote": "Henry et al., Table 1, row 59: Multi-grains bread, Malaysia, GI 56 ± 6.2 (SEM), 12 healthy participants, 25 g available carbohydrate, glucose reference over 2 hours. Original study: Mohd Yusof et al., Glycaemic index of four commercially available breads in Malaysia, International Journal of Food Sciences and Nutrition 60 (2009), 487–496, doi:10.1080/09637480701804268. The value is reused from the CC BY compendium, not from an unlicensed copy of the original paper.",
+    "matchNoteDe": "Richtwert eines in Malaysia getesteten Mehrkornbrots, aus einer wissenschaftlichen Übersicht. Getestet an zwölf gesunden Personen. Die Rezeptur des allgemeinen USDA-Mehrkornbrots ist nicht als identisch belegt.",
+    "matchNoteEn": "Reference for a multigrain bread tested in Malaysia, reported in a scientific compendium, with 12 healthy participants. The generic USDA bread recipe is not verified as identical.",
+    "reference": "glucose",
+    "match": "similar-food"
+  },
+  {
+    "fdcId": 170093,
+    "gi": 83,
+    "sourceId": "henry2021",
+    "locator": "Table 1, row 587 (reference 114)",
+    "sourceFood": "Irish potato, baked; West India",
+    "sourceNote": "Henry et al., Table 1, row 587: Irish potato, baked, West India, GI 83 ± 6 (SEM), 10 healthy participants, 50 g available carbohydrate, glucose reference over 2 hours. Original study: Bahado-Singh PS et al. Food processing methods influence the glycaemic indices of some commonly eaten West Indian carbohydrate-rich foods. British Journal of Nutrition 96 (2006), 476–481, PMID 16925852. The value is taken from the CC BY compendium. The table does not specify whether the baked potato skin was consumed.",
+    "matchNoteDe": "Studien-Richtwert für gebackene Kartoffeln, aus einer wissenschaftlichen Übersicht; zehn gesunde Personen. Sorte und Schalenverzehr sind in der Tabellenzeile nicht näher angegeben. Der USDA-Eintrag enthält Fleisch und Schale.",
+    "matchNoteEn": "Study reference for baked potato, from a scientific compendium, with 10 healthy participants. Cultivar and consumption of the skin are not specified in the table; the USDA record includes flesh and skin.",
+    "reference": "glucose",
+    "match": "similar-food"
+  },
+  {
+    "fdcId": 168483,
+    "gi": 90.9,
+    "sourceId": "henry2021",
+    "locator": "Table 1, row 413 (reference 100)",
+    "sourceFood": "Baked sweet potatoes, Korea",
+    "sourceNote": "Henry et al., Table 1, row 413: Baked sweet potatoes, Korea, GI 90.9 ± 9.6 (SEM), 10 healthy participants, 50 g available carbohydrate, glucose reference over 2 hours. Original study reference 100 in the compendium. This baked-food value is not assigned to the raw or boiled USDA entries. Cultivar and exact baking duration are not stated in this table row.",
+    "matchNoteDe": "Richtwert für gebackene Süßkartoffeln aus Korea; zehn gesunde Personen. Sorte und genaue Backdauer sind in der Tabellenzeile nicht genannt. Dieser Wert gilt als Orientierung für die gebackene, nicht für die rohe oder gekochte Variante.",
+    "matchNoteEn": "Reference for baked sweet potatoes from Korea, tested in 10 healthy participants. Cultivar and exact baking duration are not stated in the table. Used for the baked entry, not the raw or boiled variants.",
+    "reference": "glucose",
+    "match": "similar-food"
+  },
+  {
+    "fdcId": 168871,
+    "gi": 64.4,
+    "sourceId": "henry2021",
+    "locator": "Table 1, row 451 (reference 103)",
+    "sourceFood": "Cooked millet (foxtail millet), China",
+    "sourceNote": "Henry et al., Table 1, row 451: Cooked millet, China, GI 64.4 ± 8.5 (SEM), 10 healthy participants, 50 g available carbohydrate, glucose reference over 2 hours. Original study: Ren X et al. In vitro starch digestibility and in vivo glycemic response of foxtail millet and its products. Food & Function 7 (2016), 372–379, doi:10.1039/C5FO01074H. The USDA record does not identify a millet species; this is a transferred foxtail-millet reference, not a species-specific measurement of the USDA record. No value is assigned to dry millet.",
+    "matchNoteDe": "Übertragener Studien-Richtwert für gekochte Kolbenhirse aus China; zehn gesunde Personen. Im USDA-Eintrag ist die Hirseart nicht angegeben. Andere Hirsearten und Garzeiten können deutlich andere GI-Werte haben.",
+    "matchNoteEn": "Transferred study reference for cooked foxtail millet from China, with 10 healthy participants. The USDA record does not specify the millet species; other species and cooking times can give substantially different GI values.",
+    "reference": "glucose",
+    "match": "similar-food"
+  },
+  {
+    "fdcId": 169098,
+    "gi": 51.3,
+    "sourceId": "visuthranukul2022",
+    "locator": "Table 2, Florida orange juice, GI mean",
+    "sourceFood": "100% Florida orange juice with orange pulp and sac, Malee Brand, Thailand",
+    "sourceNote": "Table 2 reports mean GI 51.3 ± 25.9 (SD), 12 healthy participants, 50 g available carbohydrate, glucose reference measured twice, over 120 minutes. This was a commercial 100% Florida orange juice with pulp (Malee Brand), not the exact raw USDA orange juice. The tangerine juice, mixed-berry juice and vegetable mixture results were not assigned to pure orange juice.",
+    "matchNoteDe": "Übertragener Richtwert für einen handelsüblichen 100-%-Orangensaft mit Fruchtfleisch; zwölf gesunde Personen. Die Studie untersuchte nicht den konkreten rohen USDA-Saft. Sorte und Verarbeitung können abweichen; die Streuung in der Studie war groß.",
+    "matchNoteEn": "Transferred reference for a commercial 100% orange juice with pulp, with 12 healthy participants. The study did not test the exact raw USDA juice; cultivar and processing may differ, and the study reported wide variation.",
+    "reference": "glucose",
+    "match": "similar-food"
+  }
+]

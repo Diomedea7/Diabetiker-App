@@ -1,0 +1,301 @@
+id	category	name_de	name_en	usda_description	portion_g	gi	gi_slug	match_count	gi_source_id	gi_locator	gi_match
+usda-171688	fruit	Apfel, mit Schale, roh	Apple, skin on, raw	Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)	150	36	apples	1	peach		
+usda-173928	fruit	Apfel, gekocht, ohne Schale	Apple, boiled, peeled	Apples, raw, without skin, cooked, boiled	150			1			
+usda-167772	fruit	Apfelmus, ungesüßt	Applesauce, unsweetened	Applesauce, canned, unsweetened, with added ascorbic acid	125	45	applesauce	2	peach		
+usda-171697	fruit	Aprikose, roh	Apricot, raw	Apricots, raw	100	34	apricots	1	peach		
+usda-173941	fruit	Aprikosen, getrocknet	Apricots, dried	Apricots, dried, sulfured, uncooked	30	31	dried-apricots	1	peach		
+usda-171705	fruit	Avocado, roh	Avocado, raw	Avocados, raw, all commercial varieties	70			1			
+usda-173944	fruit	Banane, roh	Banana, raw	Bananas, raw	120	51	banana	1	peach		
+usda-173946	fruit	Brombeeren, roh	Blackberries, raw	Blackberries, raw	125			1			
+usda-171711	fruit	Heidelbeeren, roh	Blueberries, raw	Blueberries, raw	125	53	blueberries	1	peach		
+usda-171719	fruit	Süßkirschen, roh	Sweet cherries, raw	Cherries, sweet, raw	125	43	cherries	1	peach		
+usda-173954	fruit	Sauerkirschen, roh	Sour cherries, raw	Cherries, sour, red, raw	125			1			
+usda-168195	fruit	Clementine, roh	Clementine, raw	Clementines, raw	80			1			
+usda-173964	fruit	Johannisbeeren, rot und weiß, roh	Red and white currants, raw	Currants, red and white, raw	100			1			
+usda-168191	fruit	Datteln, Medjool	Medjool dates	Dates, medjool	30	42	dates	1	peach		
+usda-173021	fruit	Feige, roh	Fig, raw	Figs, raw	80	51	figs	1	peach		
+usda-174665	fruit	Feigen, getrocknet	Figs, dried	Figs, dried, uncooked	30			1			
+usda-174683	fruit	Weintrauben, roh	Grapes, raw	Grapes, red or green (European type, such as Thompson seedless), raw	125	53	grapes	1	peach		
+usda-174673	fruit	Grapefruit, rosa, roh	Pink grapefruit, raw	Grapefruit, raw, pink and red, all areas	150			1			
+usda-173044	fruit	Guave, roh	Guava, raw	Guavas, common, raw	100	12	guava	1	peach		
+usda-168153	fruit	Kiwi, grün, roh	Green kiwi, raw	Kiwifruit, green, raw	100	52	kiwi	1	peach		
+usda-167746	fruit	Zitrone, ohne Schale, roh	Lemon, peeled, raw	Lemons, raw, without peel	30			1			
+usda-168155	fruit	Limette, roh	Lime, raw	Limes, raw	30			1			
+usda-169086	fruit	Litschi, roh	Lychee, raw	Litchis, raw	100	47.9		1	chen2011	Table 3, Lychees, healthy subjects	same-food-form
+usda-169910	fruit	Mango, roh	Mango, raw	Mangos, raw	150	51	mango	1	peach		
+usda-169914	fruit	Nektarine, roh	Nectarine, raw	Nectarines, raw	140	43	nectarine	1	peach		
+usda-169097	fruit	Orange, roh	Orange, raw	Oranges, raw, all commercial varieties	150	43	oranges	1	peach		
+usda-169928	fruit	Pfirsich, roh	Peach, raw	Peaches, yellow, raw	150	42	peaches	1	peach		
+usda-169118	fruit	Birne, roh	Pear, raw	Pears, raw	160	33	pear	1	peach		
+usda-169936	fruit	Birne, Konserve in Saft	Pear, canned in juice	Pears, canned, juice pack, solids and liquids	125			1			
+usda-169124	fruit	Ananas, roh	Pineapple, raw	Pineapple, raw, all varieties	150	59	pineapple	1	peach		
+usda-167767	fruit	Ananas, Konserve in Saft	Pineapple, canned in juice	Pineapple, canned, juice pack, drained	125			1			
+usda-169949	fruit	Pflaume, roh	Plum, raw	Plums, raw	100	39	plum	1	peach		
+usda-168162	fruit	Trockenpflaumen	Prunes, dried	Plums, dried (prunes), uncooked	30	35	prunes	1	peach		
+usda-169134	fruit	Granatapfel, roh	Pomegranate, raw	Pomegranates, raw	100	35	pomegranate	1	peach		
+usda-167755	fruit	Himbeeren, roh	Raspberries, raw	Raspberries, raw	125			1			
+usda-167762	fruit	Erdbeeren, roh	Strawberries, raw	Strawberries, raw	150	40	strawberries	1	peach		
+usda-167765	fruit	Wassermelone, roh	Watermelon, raw	Watermelon, raw	200	76	watermelon	1	peach		
+usda-169911	fruit	Honigmelone, roh	Honeydew melon, raw	Melons, honeydew, raw	150			1			
+usda-170379	vegetables	Brokkoli, roh	Broccoli, raw	Broccoli, raw	150			1			
+usda-169967	vegetables	Brokkoli, gekocht	Broccoli, boiled	Broccoli, cooked, boiled, drained, without salt	150			1			
+usda-169986	vegetables	Blumenkohl, roh	Cauliflower, raw	Cauliflower, raw	150			1			
+usda-170397	vegetables	Blumenkohl, gekocht	Cauliflower, boiled	Cauliflower, cooked, boiled, drained, without salt	150			1			
+usda-170393	vegetables	Karotte, roh	Carrot, raw	Carrots, raw	100			1			
+usda-170394	vegetables	Karotte, gekocht	Carrot, boiled	Carrots, cooked, boiled, drained, without salt	150	39	carrots	1	peach		
+usda-170419	vegetables	Erbsen, grün, roh	Green peas, raw	Peas, green, raw	150			1			
+usda-170420	vegetables	Erbsen, grün, gekocht	Green peas, boiled	Peas, green, cooked, boiled, drained, without salt	150	48	peas	1	peach		
+usda-168462	vegetables	Spinat, roh	Spinach, raw	Spinach, raw	100			1			
+usda-168463	vegetables	Spinat, gekocht	Spinach, boiled	Spinach, cooked, boiled, drained, without salt	150			1			
+usda-168389	vegetables	Spargel, roh	Asparagus, raw	Asparagus, raw	200			1			
+usda-168390	vegetables	Spargel, gekocht	Asparagus, boiled	Asparagus, cooked, boiled, drained	200			1			
+usda-169961	vegetables	Grüne Bohnen, roh	Green beans, raw	Beans, snap, green, raw	150			1			
+usda-169141	vegetables	Grüne Bohnen, gekocht	Green beans, boiled	Beans, snap, green, cooked, boiled, drained, without salt	150			1			
+usda-170383	vegetables	Rosenkohl, roh	Brussels sprouts, raw	Brussels sprouts, raw	150			1			
+usda-169971	vegetables	Rosenkohl, gekocht	Brussels sprouts, boiled	Brussels sprouts, cooked, boiled, drained, without salt	150			1			
+usda-169975	vegetables	Weißkohl, roh	Cabbage, raw	Cabbage, raw	150			1			
+usda-169976	vegetables	Weißkohl, gekocht	Cabbage, boiled	Cabbage, cooked, boiled, drained, without salt	150			1			
+usda-169977	vegetables	Rotkohl, roh	Red cabbage, raw	Cabbage, red, raw	150			1			
+usda-169978	vegetables	Rotkohl, gekocht	Red cabbage, boiled	Cabbage, red, cooked, boiled, drained, without salt	150			1			
+usda-168421	vegetables	Grünkohl, roh	Kale, raw	Kale, raw	100			1			
+usda-169238	vegetables	Grünkohl, gekocht	Kale, boiled	Kale, cooked, boiled, drained, without salt	150			1			
+usda-169291	vegetables	Zucchini, roh	Zucchini, raw	Squash, summer, zucchini, includes skin, raw	150			1			
+usda-169292	vegetables	Zucchini, gekocht	Zucchini, boiled	Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt	150			1			
+usda-169228	vegetables	Aubergine, roh	Eggplant, raw	Eggplant, raw	150			1			
+usda-169229	vegetables	Aubergine, gekocht	Eggplant, boiled	Eggplant, cooked, boiled, drained, without salt	150			1			
+usda-170108	vegetables	Paprika, rot, roh	Red pepper, raw	Peppers, sweet, red, raw	150			1			
+usda-170427	vegetables	Paprika, grün, roh	Green pepper, raw	Peppers, sweet, green, raw	150			1			
+usda-169383	vegetables	Paprika, gelb, roh	Yellow pepper, raw	Peppers, sweet, yellow, raw	150			1			
+usda-168448	vegetables	Kürbis, roh	Pumpkin, raw	Pumpkin, raw	200			1			
+usda-168449	vegetables	Kürbis, gekocht	Pumpkin, boiled	Pumpkin, cooked, boiled, drained, without salt	200	64	pumpkin	1	peach		
+usda-169251	vegetables	Champignons, roh	White mushrooms, raw	Mushrooms, white, raw	150			1			
+usda-169252	vegetables	Champignons, gekocht	White mushrooms, boiled	Mushrooms, white, cooked, boiled, drained, without salt	150			1			
+usda-170000	vegetables	Zwiebel, roh	Onion, raw	Onions, raw	80			1			
+usda-170001	vegetables	Zwiebel, gekocht	Onion, boiled	Onions, cooked, boiled, drained, without salt	80			1			
+usda-169230	vegetables	Knoblauch, roh	Garlic, raw	Garlic, raw	5			1			
+usda-169145	vegetables	Rote Bete, roh	Beetroot, raw	Beets, raw	150			1			
+usda-169146	vegetables	Rote Bete, gekocht	Beetroot, boiled	Beets, cooked, boiled, drained	150	64	beets	1	peach		
+usda-169988	vegetables	Stangensellerie, roh	Celery, raw	Celery, raw	100			1			
+usda-169989	vegetables	Stangensellerie, gekocht	Celery, boiled	Celery, cooked, boiled, drained, without salt	150			1			
+usda-168409	vegetables	Gurke, mit Schale, roh	Cucumber, skin on, raw	Cucumber, with peel, raw	150			1			
+usda-170457	vegetables	Tomate, roh	Tomato, raw	Tomatoes, red, ripe, raw, year round average	150			1			
+usda-170138	vegetables	Tomate, Konserve	Tomato, canned	Tomatoes, red, ripe, canned, packed in tomato juice, no salt added	150			1			
+usda-170026	vegetables	Kartoffel, roh	Potato, raw	Potatoes, flesh and skin, raw	200			1			
+usda-170440	vegetables	Kartoffel, ohne Schale, gekocht	Potato, peeled, boiled	Potatoes, boiled, cooked without skin, flesh, without salt	200	78	potatoes	1	peach		
+usda-170093	vegetables	Kartoffel, mit Schale, gebacken	Potato, skin on, baked	Potatoes, baked, flesh and skin, without salt	200	83		1	henry2021	Table 1, row 587 (reference 114)	similar-food
+usda-168482	vegetables	Süßkartoffel, roh	Sweet potato, raw	Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)	200			1			
+usda-168484	vegetables	Süßkartoffel, gekocht	Sweet potato, boiled	Sweet potato, cooked, boiled, without skin	200	54	sweet-potato	1	peach		
+usda-168483	vegetables	Süßkartoffel, gebacken	Sweet potato, baked	Sweet potato, cooked, baked in skin, flesh, without salt	200	90.9		1	henry2021	Table 1, row 413 (reference 100)	similar-food
+usda-172421	vegetables	Linsen, gekocht	Lentils, boiled	Lentils, mature seeds, cooked, boiled, without salt	150	32	lentils	1	peach		
+usda-172420	vegetables	Linsen, trocken	Lentils, dried	Lentils, raw	60			1			
+usda-173757	vegetables	Kichererbsen, gekocht	Chickpeas, boiled	Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt	150	28	chickpeas	1	peach		
+usda-173756	vegetables	Kichererbsen, trocken	Chickpeas, dried	Chickpeas (garbanzo beans, bengal gram), mature seeds, raw	60			1			
+usda-175194	vegetables	Kidneybohnen, rot, gekocht	Red kidney beans, boiled	Beans, kidney, red, mature seeds, cooked, boiled, without salt	150	24	kidney-beans	1	peach		
+usda-175195	vegetables	Kidneybohnen, rot, Konserve	Red kidney beans, canned	Beans, kidney, red, mature seeds, canned, solids and liquids	150	24	kidney-beans	1	peach		
+usda-175203	vegetables	Weiße Bohnen, gekocht	White beans, boiled	Beans, white, mature seeds, cooked, boiled, without salt	150			1			
+usda-173735	vegetables	Schwarze Bohnen, gekocht	Black beans, boiled	Beans, black, mature seeds, cooked, boiled, without salt	150	30	black-beans	1	peach		
+usda-174299	vegetables	Sojabohnen, mit Salz gekocht	Soybeans, boiled with salt	Soybeans, mature seeds, cooked, boiled, with salt	150			1			
+usda-172475	vegetables	Tofu, fest	Firm tofu	Tofu, raw, firm, prepared with calcium sulfate	150			1			
+usda-169999	vegetables	Mais, gekocht	Sweetcorn, boiled	Corn, sweet, yellow, cooked, boiled, drained, without salt	150	52	corn	1	peach		
+usda-169249	salad	Blattsalat, grün, roh	Green leaf lettuce, raw	Lettuce, green leaf, raw	80			1			
+usda-168431	salad	Blattsalat, rot, roh	Red leaf lettuce, raw	Lettuce, red leaf, raw	80			1			
+usda-169247	salad	Römersalat, roh	Romaine lettuce, raw	Lettuce, cos or romaine, raw	80			1			
+usda-169248	salad	Eisbergsalat, roh	Iceberg lettuce, raw	Lettuce, iceberg (includes crisphead types), raw	80			1			
+usda-168429	salad	Kopfsalat, roh	Butterhead lettuce, raw	Lettuce, butterhead (includes boston and bibb types), raw	80			1			
+usda-169387	salad	Rucola, roh	Arugula, raw	Arugula, raw	50			1			
+usda-168412	salad	Endivie, roh	Endive, raw	Endive, raw	80			1			
+usda-170068	salad	Brunnenkresse, roh	Watercress, raw	Watercress, raw	50			1			
+usda-169992	salad	Chicoréeblätter, roh	Chicory greens, raw	Chicory greens, raw	100			1			
+usda-169991	salad	Mangold, roh	Swiss chard, raw	Chard, swiss, raw	100			1			
+usda-169276	salad	Radieschen, roh	Radishes, raw	Radishes, raw	80			1			
+usda-169385	salad	Fenchel, roh	Fennel bulb, raw	Fennel, bulb, raw	150			1			
+usda-171077	meat	Hähnchenbrust, ohne Haut, roh	Chicken breast, skinless, raw	Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw	150			1			
+usda-171477	meat	Hähnchenbrust, ohne Haut, gebraten	Chicken breast, skinless, roasted	Chicken, broilers or fryers, breast, meat only, cooked, roasted	150			1			
+usda-173627	meat	Hähnchenschenkel, Fleisch, roh	Chicken thigh meat, raw	Chicken, broilers or fryers, dark meat, thigh, meat only, raw	150			1			
+usda-172388	meat	Hähnchenschenkel, Fleisch, gebraten	Chicken thigh meat, roasted	Chicken, broilers or fryers, thigh, meat only, cooked, roasted	150			1			
+usda-171098	meat	Putenbrust, Fleisch, roh	Turkey breast meat, raw	Turkey, whole, breast, meat only, raw	150			1			
+usda-171496	meat	Putenbrust, Fleisch, gebraten	Turkey breast meat, roasted	Turkey, whole, breast, meat only, cooked, roasted	150			1			
+usda-171505	meat	Putenhackfleisch, roh	Ground turkey, raw	Turkey, Ground, raw	150			1			
+usda-171506	meat	Putenhackfleisch, gebraten	Ground turkey, cooked	Turkey, Ground, cooked	150			1			
+usda-171790	meat	Rinderhackfleisch, 95 % mager, roh	Ground beef, 95% lean, raw	Beef, ground, 95% lean meat / 5% fat, raw	150			1			
+usda-171792	meat	Rinderhackfleisch, 95 % mager, gebraten	Ground beef, 95% lean, pan-broiled	Beef, ground, 95% lean meat / 5% fat, patty, cooked, pan-broiled	150			1			
+usda-171767	meat	Rinderfilet, mager, roh	Beef tenderloin, lean, raw	Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0" fat, all grades, raw	150			1			
+usda-170641	meat	Rinderfilet, mager, gegrillt	Beef tenderloin, lean, grilled	Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0" fat, all grades, cooked, grilled	150			1			
+usda-168249	meat	Schweinefilet, mager, roh	Pork tenderloin, lean, raw	Pork, fresh, loin, tenderloin, separable lean only, raw	150			1			
+usda-168250	meat	Schweinefilet, mager, gebraten	Pork tenderloin, lean, roasted	Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted	150			1			
+usda-174313	meat	Lammkeule, mager, roh	Lamb leg, lean, raw	Lamb, leg, whole (shank and sirloin), separable lean only, trimmed to 1/4" fat, choice, raw	150			1			
+usda-174314	meat	Lammkeule, mager, gebraten	Lamb leg, lean, roasted	Lamb, leg, whole (shank and sirloin), separable lean only, trimmed to 1/4" fat, choice, cooked, roasted	150			1			
+usda-172410	meat	Entenfleisch, ohne Haut, roh	Duck meat, skinless, raw	Duck, domesticated, meat only, raw	150			1			
+usda-172411	meat	Entenfleisch, ohne Haut, gebraten	Duck meat, skinless, roasted	Duck, domesticated, meat only, cooked, roasted	150			1			
+usda-172521	meat	Kaninchen, roh	Rabbit, raw	Game meat, rabbit, domesticated, composite of cuts, raw	150			1			
+usda-172522	meat	Kaninchen, gebraten	Rabbit, roasted	Game meat, rabbit, domesticated, composite of cuts, cooked, roasted	150			1			
+usda-169451	meat	Rinderleber, roh	Beef liver, raw	Beef, variety meats and by-products, liver, raw	100			1			
+usda-168627	meat	Rinderleber, gebraten	Beef liver, pan-fried	Beef, variety meats and by-products, liver, cooked, pan-fried	100			1			
+usda-167872	meat	Schinken, gegart, ca. 11 % Fett	Ham, roasted, approx. 11% fat	Pork, cured, ham, boneless, regular (approximately 11% fat), roasted	50			1			
+usda-174582	meat	Salami, Rind und Schwein	Salami, beef and pork	Salami, dry or hard, pork, beef	30			1			
+usda-175167	fish	Atlantischer Lachs, Zucht, roh	Atlantic salmon, farmed, raw	Fish, salmon, Atlantic, farmed, raw	150			1			
+usda-175168	fish	Atlantischer Lachs, Zucht, gegart	Atlantic salmon, farmed, cooked	Fish, salmon, Atlantic, farmed, cooked, dry heat	150			1			
+usda-171955	fish	Atlantischer Kabeljau, roh	Atlantic cod, raw	Fish, cod, Atlantic, raw	150			1			
+usda-171956	fish	Atlantischer Kabeljau, gegart	Atlantic cod, cooked	Fish, cod, Atlantic, cooked, dry heat	150			1			
+usda-173717	fish	Regenbogenforelle, Zucht, roh	Rainbow trout, farmed, raw	Fish, trout, rainbow, farmed, raw	150			1			
+usda-173718	fish	Regenbogenforelle, Zucht, gegart	Rainbow trout, farmed, cooked	Fish, trout, rainbow, farmed, cooked, dry heat	150			1			
+usda-175119	fish	Atlantische Makrele, roh	Atlantic mackerel, raw	Fish, mackerel, Atlantic, raw	150			1			
+usda-175120	fish	Atlantische Makrele, gegart	Atlantic mackerel, cooked	Fish, mackerel, Atlantic, cooked, dry heat	150			1			
+usda-175116	fish	Atlantischer Hering, roh	Atlantic herring, raw	Fish, herring, Atlantic, raw	150			1			
+usda-175117	fish	Atlantischer Hering, gegart	Atlantic herring, cooked	Fish, herring, Atlantic, cooked, dry heat	150			1			
+usda-175159	fish	Gelbflossen-Thunfisch, roh	Yellowfin tuna, raw	Fish, tuna, fresh, yellowfin, raw	150			1			
+usda-172006	fish	Gelbflossen-Thunfisch, gegart	Yellowfin tuna, cooked	Fish, tuna, yellowfin, fresh, cooked, dry heat	150			1			
+usda-173709	fish	Thunfisch, hell, in Wasser, abgetropft	Light tuna in water, drained	Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)	100			1			
+usda-175139	fish	Sardinen, in Öl, abgetropft	Sardines in oil, drained	Fish, sardine, Atlantic, canned in oil, drained solids with bone	100			1			
+usda-175176	fish	Tilapia, roh	Tilapia, raw	Fish, tilapia, raw	150			1			
+usda-175177	fish	Tilapia, gegart	Tilapia, cooked	Fish, tilapia, cooked, dry heat	150			1			
+usda-174210	fish	Garnelen, roh, ggf. mit Feuchthaltemitteln	Shrimp, raw, may contain moisture-retaining additives	Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)	125			1			
+usda-171971	fish	Garnelen, gegart, ggf. mit Feuchthaltemitteln	Shrimp, cooked, may contain moisture-retaining additives	Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)	125			1			
+usda-174216	fish	Miesmuscheln, roh	Blue mussels, raw	Mollusks, mussel, blue, raw	125			1			
+usda-174217	fish	Miesmuscheln, gegart	Blue mussels, cooked	Mollusks, mussel, blue, cooked, moist heat	125			1			
+usda-174223	fish	Tintenfisch, roh	Squid, raw	Mollusks, squid, mixed species, raw	125			1			
+usda-173687	fish	Räucherlachs	Smoked salmon	Fish, salmon, chinook, smoked	75			1			
+usda-171287	eggs	Hühnerei, ganz, roh	Hen egg, whole, raw	Egg, whole, raw, fresh	60			1			
+usda-173424	eggs	Hühnerei, hart gekocht	Hen egg, hard-boiled	Egg, whole, cooked, hard-boiled	60			1			
+usda-172186	eggs	Hühnerei, pochiert	Hen egg, poached	Egg, whole, cooked, poached	60			1			
+usda-172187	eggs	Rührei	Scrambled egg	Egg, whole, cooked, scrambled	100			1			
+usda-172183	eggs	Eiweiß, roh	Egg white, raw	Egg, white, raw, fresh	35			1			
+usda-172184	eggs	Eigelb, roh	Egg yolk, raw	Egg, yolk, raw, fresh	20			1			
+usda-171265	dairy	Vollmilch, 3,25 % Fett	Whole milk, 3.25% fat	Milk, whole, 3.25% milkfat, with added vitamin D	200	32	whole-milk	1	peach		
+usda-171267	dairy	Milch, 2 % Fett	Milk, 2% fat	Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D	200	32	reduced-fat-milk	1	peach		
+usda-170872	dairy	Milch, 1 % Fett	Milk, 1% fat	Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D	200			1			
+usda-171269	dairy	Magermilch	Skimmed milk	Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)	200	32	skim-milk	1	peach		
+usda-170874	dairy	Buttermilch, fettarm	Buttermilk, low-fat	Milk, buttermilk, fluid, cultured, lowfat	200	35	buttermilk	1	peach		
+usda-171284	dairy	Naturjoghurt, Vollmilch	Plain whole-milk yogurt	Yogurt, plain, whole milk	150			1			
+usda-170886	dairy	Naturjoghurt, fettarm	Plain low-fat yogurt	Yogurt, plain, low fat	150			1			
+usda-170887	dairy	Naturjoghurt, Magermilch	Plain non-fat yogurt	Yogurt, plain, skim milk	150			1			
+usda-171304	dairy	Griechischer Joghurt, Vollmilch, natur	Greek whole-milk yogurt, plain	Yogurt, Greek, plain, whole milk	150	14	greek-yogurt	1	peach		
+usda-170903	dairy	Griechischer Joghurt, fettarm, natur	Greek low-fat yogurt, plain	Yogurt, Greek, plain, lowfat	150			1			
+usda-170894	dairy	Griechischer Joghurt, fettfrei, natur	Greek non-fat yogurt, plain	Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)	150			1			
+usda-170888	dairy	Vanillejoghurt, fettarm	Vanilla yogurt, low-fat	Yogurt, vanilla, low fat.	150	36	regular-yogurt	1	peach		
+usda-172179	dairy	Hüttenkäse, 4 % Fett	Cottage cheese, 4% fat	Cheese, cottage, creamed, large or small curd	100			1			
+usda-173417	dairy	Hüttenkäse, 1 % Fett	Cottage cheese, 1% fat	Cheese, cottage, lowfat, 1% milkfat	100			1			
+usda-173414	dairy	Cheddar	Cheddar cheese	Cheese, cheddar (Includes foods for USDA's Food Distribution Program)	30			2			
+usda-171241	dairy	Gouda	Gouda cheese	Cheese, gouda	30			1			
+usda-171251	dairy	Emmentaler, Schweizer Art	Swiss cheese	Cheese, swiss	30			1			
+usda-170845	dairy	Mozzarella, Vollmilch	Mozzarella, whole milk	Cheese, mozzarella, whole milk	50			1			
+usda-173420	dairy	Feta	Feta cheese	Cheese, feta	50			1			
+usda-170848	dairy	Parmesan, hart	Parmesan, hard	Cheese, parmesan, hard	20			1			
+usda-172177	dairy	Brie	Brie cheese	Cheese, brie	30			1			
+usda-172178	dairy	Camembert	Camembert cheese	Cheese, camembert	30			1			
+usda-170851	dairy	Ricotta, Vollmilch	Ricotta, whole milk	Cheese, ricotta, whole milk	80			1			
+usda-173418	dairy	Frischkäse	Cream cheese	Cheese, cream	30			1			
+usda-171257	dairy	Saure Sahne, kultiviert	Sour cream, cultured	Cream, sour, cultured	30			1			
+usda-170859	dairy	Schlagsahne, flüssig	Heavy whipping cream, liquid	Cream, fluid, heavy whipping	30			1			
+usda-171275	dairy	Kondensmilch, gezuckert	Sweetened condensed milk	Milk, canned, condensed, sweetened	20	61	condensed-milk	1	peach		
+usda-167575	dairy	Vanilleeis	Vanilla ice cream	Ice creams, vanilla	75	51	ice-cream	1	peach		
+usda-169756	grains	Weißreis, Langkorn, trocken	White long-grain rice, dry	Rice, white, long-grain, regular, raw, unenriched	60			1			
+usda-169757	grains	Weißreis, Langkorn, gekocht	White long-grain rice, cooked	Rice, white, long-grain, regular, unenriched, cooked without salt	150	73	white-rice	1	peach		
+usda-169703	grains	Naturreis, Langkorn, trocken	Brown long-grain rice, dry	Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)	60			1			
+usda-169704	grains	Naturreis, Langkorn, gekocht	Brown long-grain rice, cooked	Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)	150	68	brown-rice	1	peach		
+usda-169726	grains	Wildreis, trocken	Wild rice, dry	Wild rice, raw	60			1			
+usda-168897	grains	Wildreis, gekocht	Wild rice, cooked	Wild rice, cooked	150	57	wild-rice	1	peach		
+usda-168874	grains	Quinoa, trocken	Quinoa, dry	Quinoa, uncooked	60			1			
+usda-168917	grains	Quinoa, gekocht	Quinoa, cooked	Quinoa, cooked	150	53	quinoa	1	peach		
+usda-170688	grains	Bulgur, trocken	Bulgur, dry	Bulgur, dry	60			1			
+usda-170287	grains	Bulgur, gekocht	Bulgur, cooked	Bulgur, cooked	150	48	bulgur	1	peach		
+usda-169699	grains	Couscous, trocken	Couscous, dry	Couscous, dry	60			1			
+usda-169700	grains	Couscous, gekocht	Couscous, cooked	Couscous, cooked	150	65	couscous	1	peach		
+usda-170284	grains	Graupen, trocken	Pearled barley, dry	Barley, pearled, raw	60			1			
+usda-170285	grains	Graupen, gekocht	Pearled barley, cooked	Barley, pearled, cooked	150	28	barley	1	peach		
+usda-170685	grains	Buchweizen, geröstet, trocken	Buckwheat groats, roasted, dry	Buckwheat groats, roasted, dry	60			1			
+usda-170686	grains	Buchweizen, geröstet, gekocht	Buckwheat groats, roasted, cooked	Buckwheat groats, roasted, cooked	150	54	buckwheat	1	peach		
+usda-169702	grains	Hirse, trocken	Millet, dry	Millet, raw	60			1			
+usda-168871	grains	Hirse, gekocht	Millet, cooked	Millet, cooked	150	64.4		1	henry2021	Table 1, row 451 (reference 103)	similar-food
+usda-173904	grains	Haferflocken, trocken	Rolled oats, dry	Cereals, oats, regular and quick, not fortified, dry	50			1			
+usda-173905	grains	Haferbrei, mit Wasser gekocht	Oatmeal, cooked with water	Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt	200	55	oats	1	peach		
+usda-168927	grains	Nudeln, trocken	Pasta, dry	Pasta, dry, unenriched	75			1			
+usda-168928	grains	Nudeln, gekocht	Pasta, cooked	Pasta, cooked, unenriched, without added salt	180	45	pasta	1	peach		
+usda-169738	grains	Vollkornnudeln, trocken	Whole-wheat pasta, dry	Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)	75			1			
+usda-168910	grains	Vollkornnudeln, gekocht	Whole-wheat pasta, cooked	Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)	180	54.3		1	camps2021	Table 4, Wholegrain Spaghetti, GI mean	similar-food
+usda-169742	grains	Reisnudeln, trocken	Rice noodles, dry	Rice noodles, dry	75			1			
+usda-168914	grains	Reisnudeln, gekocht	Rice noodles, cooked	Rice noodles, cooked	180	61	rice-noodles	1	peach		
+usda-169761	grains	Weizenmehl, weiß	Wheat flour, white	Wheat flour, white, all-purpose, unenriched	50			1			
+usda-168893	grains	Vollkornweizenmehl	Whole-grain wheat flour	Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)	50			1			
+usda-168885	grains	Roggenmehl, dunkel	Dark rye flour	Rye flour, dark	50			1			
+usda-169697	grains	Maismehl, Vollkorn, gelb	Yellow whole-grain cornmeal	Cornmeal, whole-grain, yellow	50			1			
+usda-174924	grains	Weißbrot	White bread	Bread, white, commercially prepared (includes soft bread crumbs)	50	75	white-bread	1	peach		
+usda-172688	grains	Weizenvollkornbrot	Whole-wheat bread	Bread, whole-wheat, commercially prepared	50	69	whole-wheat-bread	1	peach		
+usda-172684	grains	Roggenbrot	Rye bread	Bread, rye	50	58	rye-bread	1	peach		
+usda-174918	grains	Pumpernickel, amerikanische Art	Pumpernickel bread, US style	Bread, pumpernickel	50			1			
+usda-168013	grains	Mehrkornbrot	Multigrain bread	Bread, multi-grain (includes whole-grain)	50	56		2	henry2021	Table 1, row 59 (reference 32)	similar-food
+usda-172676	grains	Haferbrot	Oat bread	Bread, oat bran	50			1			
+usda-172816	grains	Fladenbrot, Pita, weiß	White pita bread	Bread, pita, white, unenriched	60	57	pita-bread	1	peach		
+usda-175050	grains	Bagel, natur	Plain bagel	Bagels, plain, unenriched, with calcium propionate (includes onion, poppy, sesame)	90	72	bagels	2	peach		
+usda-172810	grains	Brötchen, mit Milch zubereitet	Bread roll, made with milk	Rolls, dinner, plain, prepared from recipe, made with low fat (2%) milk	50			1			
+usda-172828	grains	Englischer Muffin, natur	English muffin, plain	English muffins, plain, unenriched, with calcium propionate (includes sourdough)	60	70	english-muffins	2	peach		
+usda-174987	grains	Croissant, mit Butter	Butter croissant	Croissants, butter	60	67	croissant	1	peach		
+usda-175006	grains	Pfannkuchen, aus Backmischung, zubereitet	Pancakes, prepared from complete mix	Pancakes, plain, dry mix, complete, prepared	100	66	pancakes	1	peach		
+usda-175048	grains	Waffel, tiefgekühlt, getoastet	Waffle, frozen, toasted	Waffles, plain, frozen, ready -to-heat, toasted	80			1			
+usda-174648	grains	Cornflakes, Ralston	Cornflakes, Ralston	Cereals ready-to-eat, RALSTON Corn Flakes	40	81	cornflakes	1	peach		
+usda-171646	grains	Granola, selbst zubereitet	Granola, homemade	Cereals ready-to-eat, granola, homemade	50	60	granola	1	peach		
+usda-170250	grains	Reiswaffeln, natur, ungesalzen	Plain rice cakes, unsalted	Snacks, rice cakes, brown rice, plain, unsalted	20	82	rice-cakes	1	peach		
+usda-167959	grains	Popcorn, ohne Fett gepufft	Popcorn, air-popped	Snacks, popcorn, air-popped	25	65	popcorn	1	peach		
+usda-172746	grains	Salzcracker	Saltine crackers	Crackers, saltines (includes oyster, soda, soup)	30	70	crackers	1	peach		
+usda-167535	grains	Weizentortilla	Wheat tortilla	Tortillas, ready-to-bake or -fry, flour, shelf stable	60			3			
+usda-167558	grains	Mais-Tortillachips, natur	Plain corn tortilla chips	Snacks, tortilla chips, plain, white corn, salted	30	63	tortilla-chips	1	peach		
+usda-170567	nuts	Mandeln	Almonds	Nuts, almonds	30			1			
+usda-170187	nuts	Walnüsse	Walnuts	Nuts, walnuts, english	30			1			
+usda-170581	nuts	Haselnüsse	Hazelnuts	Nuts, hazelnuts or filberts	30			1			
+usda-170162	nuts	Cashewkerne, roh	Cashews, raw	Nuts, cashew nuts, raw	30	22	cashews	1	peach		
+usda-170184	nuts	Pistazien, roh	Pistachios, raw	Nuts, pistachio nuts, raw	30	22	pistachios	1	peach		
+usda-170182	nuts	Pekannüsse	Pecans	Nuts, pecans	30			1			
+usda-170569	nuts	Paranüsse, getrocknet	Brazil nuts, dried	Nuts, brazilnuts, dried, unblanched	15			1			
+usda-170178	nuts	Macadamianüsse, roh	Macadamia nuts, raw	Nuts, macadamia nuts, raw	30			1			
+usda-172430	nuts	Erdnüsse, roh	Peanuts, raw	Peanuts, all types, raw	30	14	peanuts	1	peach		
+usda-173806	nuts	Erdnüsse, trocken geröstet, ungesalzen	Peanuts, dry-roasted, unsalted	Peanuts, all types, dry-roasted, without salt	30			1			
+usda-170591	nuts	Pinienkerne, getrocknet	Pine nuts, dried	Nuts, pine nuts, dried	20			1			
+usda-170556	nuts	Kürbiskerne, getrocknet	Pumpkin seeds, dried	Seeds, pumpkin and squash seed kernels, dried	20			1			
+usda-170562	nuts	Sonnenblumenkerne, getrocknet	Sunflower seeds, dried	Seeds, sunflower seed kernels, dried	20			1			
+usda-170150	nuts	Sesam, ganz, getrocknet	Sesame seeds, whole, dried	Seeds, sesame seeds, whole, dried	15			1			
+usda-169414	nuts	Leinsamen	Flaxseed	Seeds, flaxseed	15			1			
+usda-170554	nuts	Chiasamen, getrocknet	Chia seeds, dried	Seeds, chia seeds, dried	15			1			
+usda-170169	nuts	Kokosnussfleisch, roh	Coconut flesh, raw	Nuts, coconut meat, raw	30			1			
+usda-172470	nuts	Erdnussmus, ohne Salz	Peanut butter, unsalted	Peanut butter, smooth style, without salt	20	14	peanut-butter	1	peach		
+usda-171413	oils	Olivenöl	Olive oil	Oil, olive, salad or cooking	10			1			
+usda-172336	oils	Rapsöl	Canola oil	Oil, canola	10			1			
+usda-171025	oils	Sonnenblumenöl	Sunflower oil	Oil, sunflower, linoleic, (approx. 65%)	10			3			
+usda-171411	oils	Sojaöl	Soybean oil	Oil, soybean, salad or cooking	10			3			
+usda-171016	oils	Sesamöl	Sesame oil	Oil, sesame, salad or cooking	10			1			
+usda-171412	oils	Kokosöl	Coconut oil	Oil, coconut	10			1			
+usda-171030	oils	Walnussöl	Walnut oil	Oil, walnut	10			1			
+usda-173410	oils	Butter, gesalzen	Butter, salted	Butter, salted	10			1			
+usda-173430	oils	Butter, ungesalzen	Butter, unsalted	Butter, without salt	10			1			
+usda-173412	oils	Butterschmalz	Ghee	Butter oil, anhydrous	10			1			
+usda-168556	sauces	Tomatenketchup	Tomato ketchup	Catsup	20			1			
+usda-172234	sauces	Senf, gelb, zubereitet	Yellow mustard, prepared	Mustard, prepared, yellow	15			1			
+usda-171009	sauces	Mayonnaise	Mayonnaise	Salad dressing, mayonnaise, regular	15			1			
+usda-172454	sauces	Hummus, selbst zubereitet	Hummus, homemade	Hummus, home prepared	50	6	hummus	1	peach		
+usda-174524	sauces	Salsa, verzehrfertig	Salsa, ready to serve	Sauce, salsa, ready-to-serve	50			1			
+usda-174277	sauces	Sojasauce, Shoyu	Soy sauce, shoyu	Soy sauce made from soy and wheat (shoyu)	15			2			
+usda-170189	sauces	Tahini, aus geröstetem Sesam	Tahini, roasted sesame	Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)	20			1			
+usda-170054	sauces	Tomatensauce, Konserve	Tomato sauce, canned	Tomato products, canned, sauce	100			1			
+usda-170459	sauces	Tomatenmark, ohne Salz	Tomato paste, no added salt	Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)	20			1			
+usda-174523	sauces	Barbecuesauce	Barbecue sauce	Sauce, barbecue	30			1			
+usda-173469	sauces	Essig, Apfel	Apple cider vinegar	Vinegar, cider	15			1			
+usda-172240	sauces	Essig, Rotwein	Red wine vinegar	Vinegar, red wine	15			1			
+usda-171414	sauces	French-Dressing, regulär	French dressing, regular	Salad dressing, french dressing, commercial, regular	30			1			
+usda-171402	sauces	Thousand-Island-Dressing, regulär	Thousand Island dressing, regular	Salad dressing, thousand island, commercial, regular	30			1			
+usda-173647	drinks	Trinkwasser	Drinking water	Beverages, water, tap, drinking	250			1			
+usda-174158	drinks	Wasser, abgefüllt	Bottled water	Water, bottled, generic	250			1			
+usda-171890	drinks	Kaffee, aufgebrüht, ohne Zucker	Brewed coffee, unsweetened	Beverages, coffee, brewed, prepared with tap water	200			1			
+usda-171891	drinks	Espresso, ohne Zucker	Espresso, unsweetened	Beverages, coffee, brewed, espresso, restaurant-prepared	30			1			
+usda-173227	drinks	Schwarzer Tee, ohne Zucker	Black tea, unsweetened	Beverages, tea, black, brewed, prepared with tap water	200			1			
+usda-171917	drinks	Grüner Tee, ohne Zucker	Green tea, unsweetened	Beverages, tea, green, brewed, regular	200			1			
+usda-173232	drinks	Kräutertee, ohne Kamille und Zucker	Herbal tea, other than chamomile, unsweetened	Beverages, tea, herb, other than chamomile, brewed	200			1			
+usda-169098	drinks	Orangensaft, roh	Orange juice, raw	Orange juice, raw (Includes foods for USDA's Food Distribution Program)	150	51.3		1	visuthranukul2022	Table 2, Florida orange juice, GI mean	similar-food
+usda-173933	drinks	Apfelsaft, ungesüßt	Apple juice, unsweetened	Apple juice, canned or bottled, unsweetened, without added ascorbic acid	150			1			
+usda-173039	drinks	Grapefruitsaft, weiß, roh	White grapefruit juice, raw	Grapefruit juice, white, raw	150			1			
+usda-169947	drinks	Ananassaft, ungesüßt	Pineapple juice, unsweetened	Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid	150			1			
+usda-173042	drinks	Traubensaft, ungesüßt	Grape juice, unsweetened	Grape juice, canned or bottled, unsweetened, without added ascorbic acid	150			1			
+usda-170545	drinks	Tomatensaft, ohne Salz	Tomato juice, no added salt	Tomato juice, canned, without salt added	200			1			
+usda-172446	drinks	Sojadrink, Original, nicht angereichert	Soy drink, original, unfortified	Soymilk, original and vanilla, unfortified	200	34	soy-milk	1	peach		
+usda-174832	drinks	Mandeldrink, ungesüßt	Almond drink, unsweetened	Beverages, almond milk, unsweetened, shelf stable	200			1			
+usda-170174	drinks	Kokoswasser	Coconut water	Nuts, coconut water (liquid from coconuts)	200			1			
+usda-174852	drinks	Colagetränk	Cola drink	Beverages, carbonated, cola, regular	200			1			
+usda-173205	drinks	Zitronen-Limetten-Limonade, koffeinfrei	Lemon-lime soda, caffeine-free	Beverages, carbonated, lemon-lime soda, no caffeine	200			1			

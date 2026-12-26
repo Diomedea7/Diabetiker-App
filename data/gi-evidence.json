@@ -1,0 +1,287 @@
+{
+  "checked": "2026-12-26",
+  "added": [
+    {
+      "fdcId": 169086,
+      "nameDe": "Litschi, roh",
+      "gi": 47.9,
+      "sourceId": "chen2011",
+      "doi": "10.3164/jcbn.11-11",
+      "locator": "Table 3, Lychees, healthy subjects",
+      "sourceRow": [
+        "Lychees",
+        "47.9 +- 6.8",
+        "60.0 +- 8.0"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "Healthy subjects (n = 20)",
+          "Type 2 diabetes subjects (n = 17)"
+        ]
+      ],
+      "license": "CC BY (version unspecified)",
+      "licenseNotice": "This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "match": "same-food-form",
+      "limitationDe": "Studienwert für frische Litschi aus Taiwan. Untersucht wurden 20 gesunde Personen mit 25 g Kohlenhydraten je Testportion. Sorte und Herkunft des USDA-Lebensmittels sind nicht identisch belegt."
+    },
+    {
+      "fdcId": 168910,
+      "nameDe": "Vollkornnudeln, gekocht",
+      "gi": 54.3,
+      "sourceId": "camps2021",
+      "doi": "10.3390/nu13020451",
+      "locator": "Table 4, Wholegrain Spaghetti, GI mean",
+      "sourceRow": [
+        "Wholegrain Spaghetti",
+        "54.3 +- 21.9",
+        "51.4",
+        "55.1 +- 31.5",
+        "45.7",
+        "51.5 +- 26.1"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "GI (Mean +- S.D.)",
+          "GI (Median)",
+          "II (Mean +- S.D.)",
+          "II (Median)",
+          "Liking"
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (http://creativecommons.org/licenses/by/4.0/).",
+      "match": "similar-food",
+      "limitationDe": "Gemessen an Vollkornspaghetti der Marke Barilla, acht Minuten in Salzwasser gekocht; 30 gesunde Personen. Auf den allgemeinen USDA-Eintrag für gekochte Vollkornnudeln übertragen. Form, Marke und Garzeit können abweichen."
+    },
+    {
+      "fdcId": 168013,
+      "nameDe": "Mehrkornbrot",
+      "gi": 56,
+      "sourceId": "henry2021",
+      "doi": "10.1038/s41387-020-00145-w",
+      "locator": "Table 1, row 59 (reference 32)",
+      "sourceRow": [
+        "59",
+        "32",
+        "Malaysia",
+        "Multi-grains bread",
+        "56",
+        "6.2",
+        "57.9",
+        "25",
+        "12 Healthy participants",
+        "Glucose/2 h"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "Reference",
+          "Country",
+          "Food item",
+          "GI (glucose = 100)",
+          "Serving size (g) per experimental portion size",
+          "Available CHO (g) per experimental portion",
+          "Participants (type and number)",
+          "Reference food and time period"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Mean",
+          "SEM",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+      "match": "similar-food",
+      "limitationDe": "Richtwert eines in Malaysia getesteten Mehrkornbrots, aus einer wissenschaftlichen Übersicht. Getestet an zwölf gesunden Personen. Die Rezeptur des allgemeinen USDA-Mehrkornbrots ist nicht als identisch belegt."
+    },
+    {
+      "fdcId": 170093,
+      "nameDe": "Kartoffel, mit Schale, gebacken",
+      "gi": 83,
+      "sourceId": "henry2021",
+      "doi": "10.1038/s41387-020-00145-w",
+      "locator": "Table 1, row 587 (reference 114)",
+      "sourceRow": [
+        "587",
+        "114",
+        "West India",
+        "Irish potato, baked",
+        "83",
+        "6",
+        "249.63",
+        "50",
+        "10 Healthy participants",
+        "Glucose/2 h"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "Reference",
+          "Country",
+          "Food item",
+          "GI (glucose = 100)",
+          "Serving size (g) per experimental portion size",
+          "Available CHO (g) per experimental portion",
+          "Participants (type and number)",
+          "Reference food and time period"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Mean",
+          "SEM",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+      "match": "similar-food",
+      "limitationDe": "Studien-Richtwert für gebackene Kartoffeln, aus einer wissenschaftlichen Übersicht; zehn gesunde Personen. Sorte und Schalenverzehr sind in der Tabellenzeile nicht näher angegeben. Der USDA-Eintrag enthält Fleisch und Schale."
+    },
+    {
+      "fdcId": 168483,
+      "nameDe": "Süßkartoffel, gebacken",
+      "gi": 90.9,
+      "sourceId": "henry2021",
+      "doi": "10.1038/s41387-020-00145-w",
+      "locator": "Table 1, row 413 (reference 100)",
+      "sourceRow": [
+        "413",
+        "100",
+        "Korea",
+        "Baked sweet potatoes",
+        "90.9",
+        "9.6",
+        "160.3",
+        "50",
+        "10 Healthy participants",
+        "Glucose/2 h"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "Reference",
+          "Country",
+          "Food item",
+          "GI (glucose = 100)",
+          "Serving size (g) per experimental portion size",
+          "Available CHO (g) per experimental portion",
+          "Participants (type and number)",
+          "Reference food and time period"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Mean",
+          "SEM",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+      "match": "similar-food",
+      "limitationDe": "Richtwert für gebackene Süßkartoffeln aus Korea; zehn gesunde Personen. Sorte und genaue Backdauer sind in der Tabellenzeile nicht genannt. Dieser Wert gilt als Orientierung für die gebackene, nicht für die rohe oder gekochte Variante."
+    },
+    {
+      "fdcId": 168871,
+      "nameDe": "Hirse, gekocht",
+      "gi": 64.4,
+      "sourceId": "henry2021",
+      "doi": "10.1038/s41387-020-00145-w",
+      "locator": "Table 1, row 451 (reference 103)",
+      "sourceRow": [
+        "451",
+        "103",
+        "China",
+        "Cooked millet",
+        "64.4",
+        "8.5",
+        "169",
+        "50",
+        "10 Healthy participants",
+        "Glucose/2 h"
+      ],
+      "sourceHeaders": [
+        [
+          "",
+          "Reference",
+          "Country",
+          "Food item",
+          "GI (glucose = 100)",
+          "Serving size (g) per experimental portion size",
+          "Available CHO (g) per experimental portion",
+          "Participants (type and number)",
+          "Reference food and time period"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "Mean",
+          "SEM",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made. The images or other third party material in this article are included in the article’s Creative Commons license, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons license and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+      "match": "similar-food",
+      "limitationDe": "Übertragener Studien-Richtwert für gekochte Kolbenhirse aus China; zehn gesunde Personen. Im USDA-Eintrag ist die Hirseart nicht angegeben. Andere Hirsearten und Garzeiten können deutlich andere GI-Werte haben."
+    },
+    {
+      "fdcId": 169098,
+      "nameDe": "Orangensaft, roh",
+      "gi": 51.3,
+      "sourceId": "visuthranukul2022",
+      "doi": "10.1186/s41043-022-00284-z",
+      "locator": "Table 2, Florida orange juice, GI mean",
+      "sourceRow": [
+        "Florida orange juice",
+        "51.3 +- 25.9",
+        "50.47",
+        "53.4 +- 19.5",
+        "36.42",
+        "3.05",
+        "3.06"
+      ],
+      "sourceHeaders": [
+        [
+          "Tested juice",
+          "GI",
+          "CV (%)",
+          "Insulin index",
+          "CV (%)",
+          "Fructose: glucose ratio",
+          "Sucrose: glucose ratio"
+        ]
+      ],
+      "license": "CC BY 4.0",
+      "licenseNotice": "Open AccessThis article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/. The Creative Commons Public Domain Dedication waiver (http://creativecommons.org/publicdomain/zero/1.0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.",
+      "match": "similar-food",
+      "limitationDe": "Übertragener Richtwert für einen handelsüblichen 100-%-Orangensaft mit Fruchtfleisch; zwölf gesunde Personen. Die Studie untersuchte nicht den konkreten rohen USDA-Saft. Sorte und Verarbeitung können abweichen; die Streuung in der Studie war groß."
+    }
+  ]
+}

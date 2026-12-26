@@ -1,0 +1,44 @@
+.gradle/
+.gradle-user-home/
+.kotlin/
+.idea/
+*.iml
+local.properties
+**/build/
+data/raw/
+/_sources/
+data/cache/
+data/usda-index.tsv
+data/gi-index.tsv
+artifacts/
+*.jks
+*.keystore
+captures/
+
+# macOS, Xcode and Swift local output
+.DS_Store
+._*
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.ipa
+
+# Optional data tooling environments
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets and signing material
+.env
+.env.*
+!.env.example
+key.properties
+keystore.properties
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile

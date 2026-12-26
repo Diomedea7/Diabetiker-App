@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-26",
+  "dataset": "_sources\\FoodData_Central_csv_2026-10-29",
+  "tables": {
+    "nutrient.csv": {
+      "rows": 477,
+      "columns": [
+        "id",
+        "name",
+        "unit_name",
+        "nutrient_nbr",
+        "rank"
+      ],
+      "giLabelMatches": 0,
+      "matches": []
+    },
+    "food_attribute_type.csv": {
+      "rows": 5,
+      "columns": [
+        "id",
+        "name",
+        "description"
+      ],
+      "giLabelMatches": 0,
+      "matches": []
+    },
+    "food_component.csv": {
+      "rows": 3066,
+      "columns": [
+        "id",
+        "fdc_id",
+        "name",
+        "pct_weight",
+        "is_refuse",
+        "gram_weight",
+        "data_points",
+        "min_year_acquired"
+      ],
+      "giLabelMatches": 0,
+      "matches": []
+    },
+    "lab_method.csv": {
+      "rows": 305,
+      "columns": [
+        "id",
+        "description",
+        "technique"
+      ],
+      "giLabelMatches": 0,
+      "matches": []
+    }
+  },
+  "conclusionDe": "In diesem Download ist kein GI-/GL-Nährstoff definiert. food_nutrient.csv verweist mit nutrient_id auf nutrient.csv; damit liefert die Nährwerttabelle keinen numerischen GI. Bezeichnungen wie low glycemic in food.csv sind Produktnamen und kein GI-Datenfeld. Der GI lässt sich nicht aus kcal, Kohlenhydraten, Eiweiß und Fett verlässlich berechnen.",
+  "note": "This audit reads the nutrient/component dictionaries and attribute types. It does not interpret marketing descriptions as measured values, or assume zero for missing GI."
+}

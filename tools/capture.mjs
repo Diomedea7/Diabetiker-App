@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {spawnSync} from 'node:child_process';
+const name=process.argv[2]||'home';
+if(!/^[a-z0-9-]+$/.test(name))throw Error('Use a simple screenshot name.');
+const adb='C:/Users/Micro/AppData/Local/Android/Sdk/platform-tools/adb.exe';
+const result=spawnSync(adb,['exec-out','screencap','-p'],{maxBuffer:20*1024*1024,windowsHide:true});
+if(result.status!==0)throw Error(result.stderr.toString());
+fs.mkdirSync('artifacts/screenshots',{recursive:true});
+fs.writeFileSync(`artifacts/screenshots/${name}.png`,result.stdout);
+console.log(`artifacts/screenshots/${name}.png`);

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "peach",
+    "name": "Peach PCOS GI table",
+    "citation": "Peach. Glycemic Index Chart: 277 Foods With GI, GL & Low-GI List. Updated 7 October 2026. Selected reference values and food matches; GL recalculated by this app.",
+    "url": "https://pcospeach.app/pcos-glycemic-index/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "secondary-reference",
+    "commercialReuse": true
+  },
+  {
+    "id": "henry2021",
+    "name": "Henry et al. (2021)",
+    "citation": "Henry CJ, Quek RYC, Kaur B, Shyam S, Singh HKG. A glycaemic index compendium of non-western foods. Nutrition & Diabetes 11, 2 (2021). doi:10.1038/s41387-020-00145-w. Selected rows from Table 1, matched to USDA foods; GL recalculated by this app.",
+    "url": "https://www.nature.com/articles/s41387-020-00145-w",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "peer-reviewed-compendium",
+    "commercialReuse": true,
+    "rawFile": "research/henry-2021-bioc.xml",
+    "downloadUrl": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7791047/unicode"
+  },
+  {
+    "id": "camps2021",
+    "name": "Camps et al. (2021)",
+    "citation": "Camps SG, Lim J, Koh MXN, Henry CJ. The Glycaemic and Insulinaemic Response of Pasta in Chinese and Indians Compared to Asian Carbohydrate Staples: Taking Spaghetti Back to Asia. Nutrients 13(2), 451 (2021). doi:10.3390/nu13020451. Selected mean from Table 4, matched to cooked whole-wheat pasta; GL recalculated by this app.",
+    "url": "https://doi.org/10.3390/nu13020451",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "human-study",
+    "commercialReuse": true,
+    "rawFile": "research/pasta-2021-alt-bioc.xml",
+    "downloadUrl": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7911001/ascii"
+  },
+  {
+    "id": "chen2011",
+    "name": "Chen et al. (2011)",
+    "citation": "Chen YY, Wu PC, Weng SF, Liu JF. Glycemia and peak incremental indices of six popular fruits in Taiwan: healthy and Type 2 diabetes subjects compared. Journal of Clinical Biochemistry and Nutrition 49(3), 195–199 (2011). doi:10.3164/jcbn.11-11. Selected healthy-participant mean from Table 3; GL recalculated by this app.",
+    "url": "https://doi.org/10.3164/jcbn.11-11",
+    "license": "CC BY (version unspecified)",
+    "licenseUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208016/#copyright-information",
+    "licenseNote": "The article explicitly grants unrestricted use, distribution and reproduction with attribution. A CC version number is not stated in the archived notice; no version has been invented.",
+    "evidence": "human-study",
+    "commercialReuse": true,
+    "rawFile": "research/fruits-2011-bioc.xml",
+    "downloadUrl": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC3208016/ascii"
+  },
+  {
+    "id": "visuthranukul2022",
+    "name": "Visuthranukul et al. (2022)",
+    "citation": "Visuthranukul C et al. Glycemic index and glycemic load of common fruit juices in Thailand. Journal of Health, Population and Nutrition 41, 5 (2022). doi:10.1186/s41043-022-00284-z. Selected orange-juice mean from Table 2, matched to a similar USDA food; GL recalculated by this app.",
+    "url": "https://doi.org/10.1186/s41043-022-00284-z",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "human-study",
+    "commercialReuse": true,
+    "rawFile": "research/juices-2022-bioc.xml",
+    "downloadUrl": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8886830/ascii"
+  }
+]

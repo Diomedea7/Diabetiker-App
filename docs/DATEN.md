@@ -1,0 +1,17 @@
+# Datenmodell und Datenstand
+
+300 Einträge: Obst 38, Gemüse einschließlich Hülsenfrüchten 60, Salat 12, Fleisch 24, Fisch einschließlich Meeresfrüchten 22, Eier 6, Milchprodukte 28, Getreide/Brot/Backwaren 50, Nüsse/Mandeln/Samen 18, Öle/Fette 10, Saucen/Dips/Dressings 14 und Getränke 18.
+
+Die JSON-Datei führt pro Eintrag eine stabile ID `usda-<fdcId>`, deutsche und englische Namen, Kategorie, Zubereitungszustand, vorgeschlagene Portion in Gramm, Nährwerte je 100 g, optionalen GI und Herkunftsangaben. USDA-Originalbezeichnungen sind unverändert dokumentiert. Die Ernährungstabellen sind US-amerikanische Referenzdaten; Rezepturen und Produkte in Deutschland können abweichen. Die Portionsvorschläge dienen der Bedienung und sind keine individuelle Ernährungsempfehlung.
+
+`carbsTotal` ist USDA-Nährstoff 1005, `fiber` 1079, `protein` 1003, `fat` 1004 und `kcal` 1008. `carbsAvailable` ist aus 1005 minus 1079 abgeleitet. Die originalen fünf Nährstoffangaben sind vollständig vorhanden; fehlende Nährwerte werden beim Import nicht durch null ergänzt. Der abgeleitete Wert ist auf zwei Nachkommastellen gespeichert. Die GL wird mit diesen Werten als `Double` berechnet und für die Anzeige auf maximal eine Dezimalstelle gerundet.
+
+`gi` ist bei 81 Datensätzen numerisch und bei 219 `null`. 74 Werte stammen aus den bestehenden Peach-Referenzen; sieben wurden anhand wissenschaftlicher Veröffentlichungen ergänzt. Ein fehlender GI ist keine Aussage darüber, dass der GI null sei. Die Ausgangstabelle kennzeichnet viele kohlenhydratarme Lebensmittel als nicht messbar oder nicht sinnvoll zu indexieren. Darüber hinaus bleiben nicht passend belegte Zubereitungsformen und Produkte ohne Wert. Fehlende GL bleibt auch bei kohlenhydratfreien Lebensmitteln fehlend.
+
+Die Übertragung zwischen einer GI-Veröffentlichung und einem USDA-Nährwertdatensatz ist eine **näherungsweise Zuordnung**. Daher unterscheiden sich auch die GL-Werte von denen der GI-Quelle. `giSourceId` verweist auf das Quellenregister; `giMatchNoteDe` und `giMatchNoteEn` dokumentieren Übertragbarkeit und Einschränkungen. Die Übersicht Henry et al. liefert Studienwerte mit Originalreferenzen, nicht neue eigene Labormessungen. Bei den drei übrigen neuen Quellen werden veröffentlichte Mittelwerte aus Humanstudien übernommen. Der Datenbestand enthält keine Vorhersage eines individuellen Blutzuckerverlaufs. Vor einem öffentlichen Release sind insbesondere Markenunterschiede, verschiedene Reifegrade sowie Mischprodukte und GI-Schätzungen fachlich zu prüfen.
+
+Die vier redaktionellen Bereiche haben jeweils Felder für Deutsch und Englisch: `generalInfo*`, `diabetesInfo*`, `preparationInfo*` und `practicalTips*`. Sie bleiben zunächst leer. Die Oberfläche zeigt einen Bereich erst mit vorhandenen Texten an.
+
+Der Import erfolgt beim ersten Start aus dem APK-Asset in einer Room-Transaktion. Die Metadaten speichern die Katalogrevision. Bei einer geänderten Revision wird der Katalog ersetzt; die separat gespeicherte Merkliste bleibt erhalten. Bei einem strukturellen Schemawechsel ist eine explizite Room-Migration nötig. Eine destruktive Datenbankmigration ist nicht aktiviert.
+
+Schema 2 ergänzt drei Textfelder für Quellenkennung und Übertragbarkeit. `MIGRATION_1_2` erhält Lebensmittel und Merkliste; anschließend aktualisiert der transaktionale Katalogimport die Quellenwerte. Das Quellenregister wird aus `gi_sources.json` geladen, sodass eine Publikation nicht versehentlich als Peach-Tabelle ausgezeichnet wird.
